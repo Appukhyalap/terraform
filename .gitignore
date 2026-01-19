@@ -1,7 +1,20 @@
+# Terraform
 .terraform/
 .terraform.d/
 *.tfstate
 *.tfstate.backup
+
+# AWS / CLI / SDK
+aws/
+awscliv2.zip
+
+# Keys & secrets
 *.pem
+*.key
+*.env
 .aws/
 .ssh/
+
+# OS files
+.DS_Store
+
