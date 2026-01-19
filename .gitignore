@@ -1,0 +1,7 @@
+.terraform/
+.terraform.d/
+*.tfstate
+*.tfstate.backup
+*.pem
+.aws/
+.ssh/
